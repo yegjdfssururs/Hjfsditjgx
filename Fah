@@ -1,2 +1,23 @@
 "model": https://github.com/yegjdfssururs/Hjfsditjgx/raw/refs/heads/main/tinker.glb"https://githubusercontent.com",
 
+  {
+    "name": "fuselage",
+    "area": 8,
+    "dragFactor": 8,
+    "points": { "forceSource": [0, 0, 0] }
+  },
+  {
+    "name": "wingLeft",
+    "area": 7,
+    "liftFactor": 99999999999999,
+    "dragFactor": 8,
+    "points": { "forceSource": [-3, 0, 0] }
+  },
+  {
+    "name": "wingRight",
+    "area": 7,
+    "liftFactor": 99999999999999,
+    "dragFactor": 8,
+    "points": { "forceSource": [3, 0, 0] }
+  },
+  
